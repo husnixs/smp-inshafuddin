@@ -65,7 +65,9 @@ export default function MobileNav() {
           >
             <div className="relative overflow-hidden bg-brand-emerald-deep px-6 pb-6 pt-5">
               <div className="relative flex items-center justify-between">
-                <span className="font-display text-lg font-semibold text-surface-white">SMP Inshafuddin</span>
+                <span className="text-[1.375rem] font-extrabold leading-tight tracking-tight text-surface-white">
+                  SMP Inshafuddin
+                </span>
                 <button
                   ref={closeRef}
                   type="button"
@@ -78,7 +80,7 @@ export default function MobileNav() {
                   </svg>
                 </button>
               </div>
-              <p className="relative mt-1 text-xs text-brand-gold-light">Dayah Terpadu Inshafuddin · Banda Aceh</p>
+              <p className="relative mt-1 text-xs font-medium text-brand-gold-light">Dayah Terpadu Inshafuddin · Banda Aceh</p>
             </div>
 
             <nav aria-label="Navigasi Utama (seluler)" className="flex flex-col gap-1 p-4">
@@ -90,10 +92,10 @@ export default function MobileNav() {
                     key={item.href}
                     href={item.href}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`focus-ring flex min-h-[48px] items-center justify-between rounded-control px-4 text-base transition-colors ${
+                    className={`focus-ring flex min-h-[48px] items-center justify-between rounded-control px-4 text-base font-semibold transition-colors ${
                       isActive
-                        ? 'bg-surface-sage font-semibold text-brand-emerald'
-                        : 'font-medium text-ink-primary hover:bg-surface-ivory hover:text-brand-emerald'
+                        ? 'bg-surface-sage text-brand-emerald'
+                        : 'text-ink-primary hover:bg-surface-ivory hover:text-brand-emerald'
                     }`}
                   >
                     {item.label}

@@ -83,7 +83,7 @@ export default async function TentangKamiPage() {
         <div className="mx-auto grid max-w-content grid-cols-1 gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-16 lg:px-8">
           <div className="lg:col-span-4">
             <SectionHeading id="sejarah-heading" eyebrow="Sejarah Singkat" title="Didirikan sejak tahun 1974" />
-            <p aria-hidden="true" className="-mt-4 hidden font-display text-8xl font-semibold leading-none text-brand-gold/40 lg:block">
+            <p aria-hidden="true" className="-mt-4 hidden text-7xl font-extrabold leading-none tracking-tight text-brand-gold/40 lg:block">
               1974
             </p>
           </div>
@@ -110,17 +110,17 @@ export default async function TentangKamiPage() {
         <div className="mx-auto grid max-w-content grid-cols-1 gap-6 px-4 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8">
           <div className="arch-top relative bg-brand-emerald px-8 pb-8 pt-14 text-ink-on-dark shadow-lift sm:px-10 sm:pb-10 sm:pt-16 lg:col-span-5">
             <div className="relative flex h-full flex-col">
-              <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-light">
+              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-light">
                 <ArchDivider className="h-3 w-10 text-brand-gold" />
                 Visi Sekolah
               </p>
-              <span aria-hidden="true" className="mt-6 font-display text-7xl leading-none text-brand-gold">
+              <span aria-hidden="true" className="mt-6 text-6xl font-bold leading-none text-brand-gold">
                 &ldquo;
               </span>
-              <h2 className="-mt-4 font-display text-2xl font-semibold leading-snug text-surface-white sm:text-3xl">
+              <h2 className="-mt-3 text-section-title text-surface-white">
                 Terwujudnya insan yang berkarakter, unggul dalam prestasi, dan bertaqwa kepada Allah SWT.
               </h2>
-              <p className="mt-auto border-t border-surface-white/15 pt-6 text-sm leading-relaxed lg:mt-10">
+              <p className="mt-auto border-t border-surface-white/15 pt-6 text-sm font-normal leading-relaxed lg:mt-10">
                 Visi ini menjadi rujukan utama bagi setiap kebijakan kurikulum, bimbingan kesiswaan, dan tata pergaulan di
                 SMP Inshafuddin Banda Aceh.
               </p>
@@ -128,15 +128,15 @@ export default async function TentangKamiPage() {
           </div>
 
           <div className="card-surface p-8 sm:p-10 lg:col-span-7">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-ink">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-ink">
               <ArchDivider className="h-3 w-10 text-brand-gold" />
               Misi Sekolah
             </p>
-            <h2 className="mt-3 font-display text-2xl font-semibold text-brand-emerald sm:text-3xl">Delapan misi utama</h2>
+            <h2 className="mt-3 text-section-title text-brand-emerald">Delapan misi utama</h2>
             <ol className="mt-8 space-y-4">
               {missions.map((mission, idx) => (
-                <li key={mission} className="flex items-start gap-4 text-sm leading-relaxed text-ink-primary sm:text-base">
-                  <span className="w-8 shrink-0 font-display text-xl font-semibold leading-6 text-brand-gold-ink">
+                <li key={mission} className="flex items-start gap-4 text-[15px] leading-relaxed text-ink-primary sm:text-base">
+                  <span className="w-8 shrink-0 text-lg font-bold leading-6 text-brand-gold-ink">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                   <span>{mission}</span>
@@ -155,7 +155,7 @@ export default async function TentangKamiPage() {
             {goals.map((goal) => (
               <li
                 key={goal}
-                className="flex items-start gap-4 rounded-card border border-divider bg-surface-ivory p-5 text-sm leading-relaxed text-ink-primary sm:text-base"
+                className="flex items-start gap-4 rounded-card border border-divider bg-surface-ivory p-5 text-[15px] leading-relaxed text-ink-primary sm:text-base"
               >
                 <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-gold" />
                 <span>{goal}</span>
@@ -190,14 +190,14 @@ export default async function TentangKamiPage() {
                     />
                   </MihrabFrame>
                 </div>
-                <h3 className="mt-6 font-display text-lg font-semibold text-brand-emerald">{teacher.name}</h3>
+                <h3 className="mt-6 text-card-title text-brand-emerald">{teacher.name}</h3>
                 <p className="mt-1 text-sm text-ink-muted">{teacher.role}</p>
               </li>
             ))}
           </ul>
 
           <figure className="card-surface mx-auto mt-16 max-w-3xl p-6 sm:p-8">
-            <h3 className="text-center font-display text-xl font-semibold text-brand-emerald">
+            <h3 className="text-center text-program-title text-brand-emerald">
               Bagan struktur organisasi sekolah
             </h3>
             <div className="relative mt-6 aspect-[4/3] w-full overflow-hidden rounded-control border border-divider bg-surface-white">
@@ -209,7 +209,7 @@ export default async function TentangKamiPage() {
                 className="object-contain"
               />
             </div>
-            <figcaption className="mt-3 text-center text-xs text-ink-muted">
+            <figcaption className="mt-3 text-center text-xs font-medium text-ink-muted">
               Bagan resmi struktur organisasi SMP Inshafuddin Banda Aceh.
             </figcaption>
           </figure>

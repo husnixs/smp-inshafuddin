@@ -30,7 +30,7 @@ export default function Breadcrumb({ items, tone = 'light' }: BreadcrumbProps) {
   );
 
   return (
-    <nav aria-label="Breadcrumb" className="text-xs sm:text-sm">
+    <nav aria-label="Breadcrumb" className="text-xs font-medium sm:text-[13px]">
       <JsonLd data={structuredData} />
       <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
         {trail.map((item, index) => {

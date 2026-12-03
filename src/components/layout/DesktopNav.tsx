@@ -18,10 +18,10 @@ export default function DesktopNav() {
             key={item.href}
             href={item.href}
             aria-current={isActive ? 'page' : undefined}
-            className={`focus-ring relative flex min-h-[44px] items-center rounded-control px-3 text-sm transition-colors lg:px-3.5 ${
+            className={`focus-ring relative flex min-h-[44px] items-center rounded-control px-3 text-sm font-semibold transition-colors lg:px-3.5 ${
               isActive
-                ? 'font-semibold text-brand-emerald'
-                : 'font-medium text-ink-muted hover:bg-surface-sage/70 hover:text-brand-emerald'
+                ? 'text-brand-emerald'
+                : 'text-ink-muted hover:bg-surface-sage/70 hover:text-brand-emerald'
             }`}
           >
             {item.label}

@@ -15,20 +15,20 @@ export default function WelcomeSection() {
           <div className="relative grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-14">
             {/* Teks sambutan */}
             <div className="order-2 lg:order-1 lg:col-span-7">
-              <p className="mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-light">
+              <p className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-light">
                 <ArchDivider className="h-3 w-10 text-brand-gold" />
                 Sambutan Kepala Sekolah
               </p>
 
               <h2
                 id="welcome-heading"
-                className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-surface-white sm:text-4xl lg:text-5xl"
+                className="text-section-title text-surface-white"
               >
                 Selamat datang di <span className="italic text-brand-gold-light">SMP Inshafuddin</span>
               </h2>
 
-              <div className="mt-6 space-y-4 text-sm leading-relaxed text-ink-on-dark sm:text-base">
-                <p className="font-display text-lg italic text-brand-gold-light">
+              <div className="mt-6 space-y-4 text-[15px] font-normal leading-relaxed text-ink-on-dark sm:text-base">
+                <p className="text-base font-medium italic leading-relaxed text-brand-gold-light sm:text-lg">
                   Assalaamu’alaikum Warahmatullahi Wabarakatuh.
                 </p>
                 <p>
@@ -77,10 +77,10 @@ export default function WelcomeSection() {
                 </MihrabFrame>
 
                 <figcaption className="relative z-10 mx-auto -mt-8 w-[92%] rounded-control border border-brand-gold-light/60 bg-brand-gold-light px-4 py-3 text-center shadow-lift">
-                  <span className="block font-display text-lg font-semibold leading-tight text-brand-emerald-deep">
+                  <span className="block text-card-title text-brand-emerald-deep">
                     Warnidah, S.Pd.I
                   </span>
-                  <span className="mt-0.5 block text-xs font-semibold text-brand-emerald">
+                  <span className="mt-0.5 block text-xs font-medium text-brand-emerald">
                     Kepala SMP Inshafuddin Banda Aceh
                   </span>
                 </figcaption>

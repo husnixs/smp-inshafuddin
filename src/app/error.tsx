@@ -19,10 +19,10 @@ export default function ErrorPage({ error, reset }: ErrorPageProps) {
     <section className="bg-surface-ivory px-4 py-20 text-center lg:py-32">
       <div className="mx-auto max-w-lg">
         <MihrabMark className="mx-auto h-8 w-6 text-brand-gold" />
-        <h1 className="mt-6 font-display text-3xl font-semibold tracking-tight text-brand-emerald sm:text-4xl">
+        <h1 className="mt-6 text-section-title text-brand-emerald">
           Halaman belum dapat dimuat
         </h1>
-        <p className="mt-4 text-base leading-relaxed text-ink-muted">
+        <p className="mt-4 text-base font-normal leading-relaxed text-ink-muted">
           Terjadi gangguan saat mengambil konten dari server sekolah. Silakan coba lagi beberapa saat lagi.
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

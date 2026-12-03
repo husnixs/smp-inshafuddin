@@ -75,7 +75,7 @@ export default async function BeritaPage({ searchParams }: BeritaPageProps) {
         breadcrumb={[{ label: 'Berita' }]}
       >
         {total > 0 && (
-          <span className="inline-flex items-center rounded-full border border-brand-gold/40 bg-surface-white/10 px-3.5 py-1.5 text-xs font-semibold text-brand-gold-light">
+          <span className="inline-flex items-center rounded-full border border-brand-gold/40 bg-surface-white/10 px-3.5 py-1.5 text-xs font-medium text-brand-gold-light">
             {total} artikel terbit
           </span>
         )}
@@ -85,7 +85,7 @@ export default async function BeritaPage({ searchParams }: BeritaPageProps) {
         <div className="mx-auto max-w-content space-y-12 px-4 sm:px-6 lg:px-8">
           {posts.length === 0 ? (
             <div className="card-surface mx-auto max-w-xl p-10 text-center">
-              <h2 className="font-display text-2xl font-semibold text-brand-emerald">
+              <h2 className="text-program-title text-brand-emerald">
                 {failed ? 'Berita belum dapat dimuat' : 'Belum ada berita'}
               </h2>
               <p className="mt-2 text-sm text-ink-muted">
@@ -133,7 +133,7 @@ export default async function BeritaPage({ searchParams }: BeritaPageProps) {
               )}
 
               <span className="px-3 text-sm text-ink-muted">
-                Halaman <span className="font-display text-lg font-semibold text-brand-emerald">{currentPage}</span> dari{' '}
+                Halaman <span className="text-base font-bold text-brand-emerald">{currentPage}</span> dari{' '}
                 {totalPages}
               </span>
 

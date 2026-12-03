@@ -15,7 +15,7 @@ export default function ArrowLink({ href, children, tone = 'light', size = 'md',
     tone === 'dark'
       ? 'text-brand-gold-light hover:text-surface-white focus-ring-dark'
       : 'text-brand-emerald hover:text-brand-emerald-hover focus-ring';
-  const sizeClass = size === 'sm' ? 'text-sm' : 'text-sm sm:text-base';
+  const sizeClass = size === 'sm' ? 'text-sm' : 'text-sm sm:text-[15px]';
 
   return (
     <Link

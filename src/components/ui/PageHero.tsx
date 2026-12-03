@@ -20,14 +20,14 @@ export default function PageHero({ eyebrow, title, description, breadcrumb, chil
       <div className="relative mx-auto max-w-content px-4 pb-14 pt-8 sm:px-6 lg:px-8 lg:pb-20 lg:pt-10">
         <Breadcrumb items={breadcrumb} tone="dark" />
         <div className="mt-10 max-w-3xl lg:mt-14">
-          <p className="mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-light">
+          <p className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-light">
             <ArchDivider className="h-3 w-10 text-brand-gold" />
             {eyebrow}
           </p>
-          <h1 className="font-display text-[2.125rem] font-semibold leading-[1.1] tracking-tight text-surface-white sm:text-5xl">
+          <h1 className="text-page-hero text-surface-white">
             {title}
           </h1>
-          {description && <p className="mt-5 text-base leading-relaxed text-ink-on-dark sm:text-lg">{description}</p>}
+          {description && <p className="mt-5 text-base font-normal leading-relaxed text-ink-on-dark sm:text-lg">{description}</p>}
           {children && <div className="mt-6">{children}</div>}
         </div>
       </div>
