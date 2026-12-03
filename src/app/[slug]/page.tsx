@@ -53,16 +53,16 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         <div className="mx-auto max-w-3xl px-4 pb-10 pt-8 sm:px-6 lg:pb-14 lg:pt-10">
           <Breadcrumb items={[{ label: 'Berita', href: '/berita/' }, { label: cleanTitle }]} />
 
-          <p className="mt-10 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-ink">
+          <p className="mt-10 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-ink">
             <ArchDivider className="h-3 w-10 text-brand-gold" />
             Warta Sekolah
           </p>
 
-          <h1 className="mt-4 font-display text-3xl font-semibold leading-[1.15] tracking-tight text-brand-emerald sm:text-4xl lg:text-5xl">
+          <h1 className="mt-4 text-page-hero text-brand-emerald">
             {cleanTitle}
           </h1>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-muted">
+          <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] font-medium text-ink-muted">
             <span className="inline-flex items-center gap-2">
               <svg aria-hidden="true" className="h-4 w-4 text-brand-gold-ink" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
@@ -94,7 +94,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         )}
 
         <div
-          className="content-prose mt-10 text-base sm:text-lg"
+          className="content-prose mt-10"
           dangerouslySetInnerHTML={{ __html: post.content.rendered }}
         />
 
@@ -105,7 +105,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           >
             &larr; Kembali ke arsip berita
           </Link>
-          <p className="text-xs text-ink-muted">Dipublikasikan oleh SMP Inshafuddin Banda Aceh</p>
+          <p className="text-xs font-medium text-ink-muted">Dipublikasikan oleh SMP Inshafuddin Banda Aceh</p>
         </footer>
       </div>
     </article>

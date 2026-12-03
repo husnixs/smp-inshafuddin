@@ -69,12 +69,12 @@ export default function OverviewSection() {
                 <span className="arch-top-sm flex h-14 w-12 items-end justify-center bg-surface-sage pb-2.5 text-brand-emerald transition-colors duration-300 group-hover:bg-brand-emerald group-hover:text-brand-gold-light">
                   {pillar.icon}
                 </span>
-                <span aria-hidden="true" className="font-display text-4xl font-semibold text-brand-gold/60">
+                <span aria-hidden="true" className="text-3xl font-bold tracking-tight text-brand-gold/60">
                   {String(index + 1).padStart(2, '0')}
                 </span>
               </div>
-              <h3 className="mt-6 font-display text-2xl font-semibold text-brand-emerald">{pillar.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">{pillar.description}</p>
+              <h3 className="mt-6 text-program-title text-brand-emerald">{pillar.title}</h3>
+              <p className="mt-3 text-[15px] font-normal leading-relaxed text-ink-muted sm:text-base">{pillar.description}</p>
             </li>
           ))}
         </ol>

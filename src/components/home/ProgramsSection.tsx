@@ -59,16 +59,16 @@ function ProgramPanel({ program }: { program: Program }) {
           {program.badge}
         </span>
         <h3
-          className={`mt-5 font-display text-2xl font-semibold sm:text-3xl ${
+          className={`mt-5 text-program-title ${
             isDark ? 'text-surface-white' : 'text-brand-emerald'
           }`}
         >
           {program.title}
         </h3>
-        <p className={`mt-4 text-sm leading-relaxed sm:text-base ${isDark ? '' : 'text-ink-muted'}`}>
+        <p className={`mt-4 text-[15px] font-normal leading-relaxed sm:text-base ${isDark ? '' : 'text-ink-muted'}`}>
           {program.description}
         </p>
-        <ul className={`mb-8 mt-6 space-y-3.5 text-sm sm:text-base ${isDark ? 'text-surface-white' : 'text-ink-primary'}`}>
+        <ul className={`mb-8 mt-6 space-y-3.5 text-[15px] sm:text-base ${isDark ? 'text-surface-white' : 'text-ink-primary'}`}>
           {program.points.map((point) => (
             <li key={point} className="flex items-start gap-3">
               <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-brand-gold" />

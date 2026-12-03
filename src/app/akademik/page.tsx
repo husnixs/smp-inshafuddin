@@ -73,12 +73,12 @@ export default function AkademikPage() {
       <section aria-label="Landasan kurikulum" className="bg-surface-white py-16 lg:py-24">
         <div className="mx-auto grid max-w-content grid-cols-1 gap-6 px-4 sm:px-6 md:grid-cols-2 lg:gap-8 lg:px-8">
           <article className="card-surface p-8 sm:p-10">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-ink">
+            <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-ink">
               <ArchDivider className="h-3 w-10 text-brand-gold" />
               Standar Nasional
             </p>
-            <h2 className="mt-4 font-display text-2xl font-semibold text-brand-emerald sm:text-3xl">Kurikulum Nasional</h2>
-            <p className="mt-4 text-sm leading-relaxed text-ink-muted sm:text-base">
+            <h2 className="mt-4 text-section-title text-brand-emerald">Kurikulum Nasional</h2>
+            <p className="mt-4 text-[15px] font-normal leading-relaxed text-ink-muted sm:text-base">
               Kurikulum yang berlaku pada SMP Inshafuddin mengikuti kurikulum tingkat SMP sesuai dengan ketentuan
               Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. Seluruh buku teks pembelajaran disediakan di
               perpustakaan sekolah untuk memastikan setiap siswa memiliki akses materi yang memadai.
@@ -88,14 +88,14 @@ export default function AkademikPage() {
           <article className="relative isolate overflow-hidden rounded-hero bg-brand-emerald p-8 text-ink-on-dark shadow-lift sm:p-10">
             <GirihPattern className="text-brand-gold/[0.14]" />
             <div className="relative">
-              <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-light">
+              <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-light">
                 <ArchDivider className="h-3 w-10 text-brand-gold" />
                 Pesantren Terpadu
               </p>
-              <h2 className="mt-4 font-display text-2xl font-semibold text-surface-white sm:text-3xl">
+              <h2 className="mt-4 text-section-title text-surface-white">
                 Kurikulum Dayah Terpadu
               </h2>
-              <p className="mt-4 text-sm leading-relaxed sm:text-base">
+              <p className="mt-4 text-[15px] font-normal leading-relaxed sm:text-base">
                 Untuk pendidikan agama Islam dan ketrampilan keagamaan, sekolah mengintegrasikan kurikulum khas Dayah
                 Terpadu Inshafuddin. Siswa mendapatkan pengajaran kitab mu’tabarah, fardhu ‘ain, pembiasaan shalat
                 berjamaah, serta adab Islami di bawah bimbingan para dewan guru dan ustadz.
@@ -117,12 +117,12 @@ export default function AkademikPage() {
                   <span className="inline-block rounded-full bg-surface-sage px-3 py-1 text-xs font-semibold text-brand-emerald">
                     {feature.badge}
                   </span>
-                  <span aria-hidden="true" className="font-display text-3xl font-semibold leading-none text-brand-gold/60">
+                  <span aria-hidden="true" className="text-2xl font-bold leading-none text-brand-gold/60">
                     {String(idx + 1).padStart(2, '0')}
                   </span>
                 </div>
-                <h3 className="mt-5 font-display text-xl font-semibold text-brand-emerald">{feature.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-muted">{feature.desc}</p>
+                <h3 className="mt-5 text-program-title text-brand-emerald">{feature.title}</h3>
+                <p className="mt-3 text-sm font-normal leading-relaxed text-ink-muted sm:text-[15px]">{feature.desc}</p>
               </li>
             ))}
           </ol>

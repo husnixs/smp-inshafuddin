@@ -16,7 +16,7 @@ export default function Header() {
 
       {/* Pita identitas */}
       <div className="bg-brand-emerald-deep text-ink-on-dark">
-        <div className="mx-auto flex max-w-content items-center justify-between gap-4 px-4 py-1.5 text-xs sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-content items-center justify-between gap-4 px-4 py-1.5 text-xs font-medium sm:px-6 lg:px-8">
           <span>
             <span className="hidden sm:inline">Bagian dari Dayah Terpadu Inshafuddin</span>
             <span className="sm:hidden">Dayah Terpadu Inshafuddin</span>

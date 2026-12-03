@@ -41,19 +41,19 @@ export default function NewsCard({ post, headingLevel: Heading = 'h3', imageSize
       </div>
 
       <div className="flex flex-1 flex-col p-6">
-        <p className="mb-3 flex items-center gap-2 text-xs font-semibold text-brand-gold-ink">
+        <p className="mb-3 flex items-center gap-2 text-xs font-medium text-brand-gold-ink">
           <time dateTime={post.date}>{formatIndonesianDate(post.date)}</time>
           <span aria-hidden="true" className="h-1 w-1 rounded-full bg-brand-gold" />
           <span>Berita</span>
         </p>
 
-        <Heading className="font-display text-lg font-semibold leading-snug text-ink-primary transition-colors group-hover:text-brand-emerald sm:text-xl">
+        <Heading className="text-card-title text-ink-primary transition-colors group-hover:text-brand-emerald">
           <Link href={href} className="line-clamp-3 focus:outline-none after:absolute after:inset-0">
             {title}
           </Link>
         </Heading>
 
-        <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-muted">{buildExcerpt(post)}</p>
+        <p className="mt-3 line-clamp-3 flex-1 text-sm font-normal leading-relaxed text-ink-muted sm:text-[15px]">{buildExcerpt(post)}</p>
 
         <span aria-hidden="true" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-emerald">
           Baca selengkapnya

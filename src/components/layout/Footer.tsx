@@ -6,7 +6,7 @@ import ArcadeBand from '@/components/ui/ArcadeBand';
 
 function FooterHeading({ children }: { children: string }) {
   return (
-    <h2 className="mb-5 text-xs font-bold uppercase tracking-[0.18em] text-brand-gold-light">
+    <h2 className="mb-5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-gold-light">
       {children}
     </h2>
   );
@@ -81,7 +81,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-surface-white/10 pt-8 text-xs sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-3 border-t border-surface-white/10 pt-8 text-xs font-medium sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {currentYear} SMP Inshafuddin Banda Aceh. Hak cipta dilindungi.</p>
           <p className="text-brand-gold-light">Membina ilmu dan akhlak sejak 1974</p>
         </div>

@@ -45,19 +45,19 @@ export default function SectionHeading({
   const textBlock = (
     <div className={isCentered ? 'mx-auto max-w-2xl text-center' : 'max-w-2xl'}>
       <p
-        className={`mb-3 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] ${styles.eyebrow}`}
+        className={`mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] ${styles.eyebrow}`}
       >
         <ArchDivider className="h-3 w-10 text-brand-gold" />
         {eyebrow}
       </p>
       <Heading
         id={id}
-        className={`font-display text-[1.75rem] font-semibold leading-[1.15] tracking-tight sm:text-4xl ${styles.title}`}
+        className={`text-section-title ${styles.title}`}
       >
         {title}
       </Heading>
       {description && (
-        <p className={`mt-4 text-base leading-relaxed ${styles.description}`}>{description}</p>
+        <p className={`mt-4 text-[15px] font-normal leading-relaxed sm:text-base ${styles.description}`}>{description}</p>
       )}
     </div>
   );

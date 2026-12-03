@@ -23,16 +23,16 @@ export default function HeroSection({ heroImageUrl }: HeroSectionProps) {
           <div className="lg:col-span-5">
             {/* Nama sekolah menjadi bagian H1 agar entitas utama halaman jelas bagi mesin pencari & AI. */}
             <h1 id="hero-heading">
-              <span className="mb-4 block font-sans text-sm font-semibold tracking-wide text-brand-gold-ink">
+              <span className="mb-4 block text-sm font-semibold tracking-wide text-brand-gold-ink">
                 SMP Inshafuddin Banda Aceh
                 <span className="sr-only">:</span>
               </span>
-              <span className="block font-display text-[2.5rem] font-semibold leading-[1.05] tracking-tight text-brand-emerald sm:text-6xl lg:text-[3.25rem] xl:text-[4rem]">
+              <span className="block text-hero text-brand-emerald">
                 Belajar dengan ilmu, <span className="italic text-brand-gold-ink">tumbuh</span> dengan akhlak.
               </span>
             </h1>
 
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-ink-muted sm:text-lg">
+            <p className="mt-6 max-w-lg text-base font-normal leading-relaxed text-ink-muted sm:text-lg">
               Lingkungan pendidikan terpadu di bawah naungan Yayasan Pembina Inshafuddin yang memadukan kurikulum
               nasional dan nilai-nilai dayah untuk membentuk generasi cerdas, berkarakter, dan bertakwa.
             </p>
@@ -58,11 +58,11 @@ export default function HeroSection({ heroImageUrl }: HeroSectionProps) {
             <dl className="mt-10 flex gap-8 border-t border-divider pt-6">
               <div>
                 <dt className="text-xs font-medium text-ink-muted">Berdiri sejak</dt>
-                <dd className="mt-1 font-display text-2xl font-semibold text-brand-emerald">1974</dd>
+                <dd className="mt-1 text-xl font-bold leading-snug text-brand-emerald sm:text-2xl">1974</dd>
               </div>
               <div>
                 <dt className="text-xs font-medium text-ink-muted">Model pendidikan</dt>
-                <dd className="mt-1 font-display text-2xl font-semibold text-brand-emerald">Sekolah & Dayah</dd>
+                <dd className="mt-1 text-xl font-bold leading-snug text-brand-emerald sm:text-2xl">Sekolah & Dayah</dd>
               </div>
             </dl>
           </div>

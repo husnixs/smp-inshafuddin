@@ -40,9 +40,9 @@ export default function MediaCard({
       />
       {/* Gradient menempel pada blok teks agar selalu menutupi seluruh teks, sepanjang apa pun deskripsinya */}
       <div className="media-scrim px-6 pb-6 pt-24">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-brand-gold-light">{tag}</p>
-        <Heading className="font-display text-xl font-semibold leading-snug text-surface-white">{title}</Heading>
-        <p className="mt-2.5 text-sm leading-relaxed text-ink-on-dark">{description}</p>
+        <p className="mb-2 text-xs font-medium uppercase tracking-wider text-brand-gold-light">{tag}</p>
+        <Heading className="text-card-title text-surface-white">{title}</Heading>
+        <p className="mt-2.5 text-sm font-normal leading-relaxed text-ink-on-dark sm:text-[15px]">{description}</p>
         {footer && <div className="mt-5 border-t border-surface-white/15 pt-1">{footer}</div>}
       </div>
     </article>
